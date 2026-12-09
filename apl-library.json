@@ -1,20 +1,20 @@
 {
-  "name": "davinci_cli",
-  "package": "davinci-cli",
-  "version": "1.0.0",
-  "title": "مكتبة davinci_cli — مكتبة davinci_cli للغة APL للغة APL",
-  "description": "مكتبة davinci_cli للغة APL. كلمات عربية للغة APL تلف حزمة davinci_cli.",
-  "entry": "davinci_cli_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "davinci-cli"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "davinci_cli"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-davinci_cli"
+ "name": "davinci_cli",
+ "package": "davinci-cli",
+ "version": "1.0.0",
+ "title": "مكتبة davinci_cli للغة APL",
+ "description": "مكتبة davinci_cli للغة APL. كلمات عربية للغة APL تلف حزمة davinci_cli.",
+ "entry": "davinci_cli_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "davinci-cli"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "davinci_cli"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-davinci_cli"
 }
