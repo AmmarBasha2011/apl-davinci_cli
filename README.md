@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة davinci_cli للغة APL
 
 مكتبة davinci_cli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `davinci_cli`.
